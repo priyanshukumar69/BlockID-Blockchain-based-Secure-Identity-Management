@@ -170,7 +170,7 @@ npm start
 
 # Author
 
-Harsh Kumar
+Priyanshu Kumar
 
 ---
 
